@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BiteMaps — Política de Privacidad y Términos</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.7; }
+  nav { background: #0D1829; padding: 16px 40px; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 20px; font-weight: 800; }
+  .logo .bite { color: #93C5FD; } .logo .maps { color: #FCD34D; }
+  .tabs { display: flex; gap: 8px; }
+  .tab { padding: 7px 16px; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; color: #94A3B8; background: transparent; border: 1px solid transparent; transition: all .15s; }
+  .tab:hover { color: #fff; border-color: rgba(255,255,255,0.15); }
+  .tab.active { color: #93C5FD; background: rgba(59,130,246,0.12); border-color: rgba(59,130,246,0.3); }
+  .container { max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+  .page { display: none; } .page.active { display: block; }
+  h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+  .meta { font-size: 13px; color: #64748B; margin-bottom: 40px; padding-bottom: 20px; border-bottom: 1px solid #e2e8f0; }
+  h2 { font-size: 17px; font-weight: 700; margin: 32px 0 12px; color: #0f172a; }
+  p { margin-bottom: 14px; font-size: 15px; color: #334155; }
+  ul { padding-left: 20px; margin-bottom: 14px; }
+  li { font-size: 15px; color: #334155; margin-bottom: 6px; }
+  .highlight { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; padding: 16px 20px; margin: 20px 0; }
+  .highlight p { margin: 0; color: #1e40af; font-size: 14px; }
+  a { color: #3b82f6; }
+  @media(max-width:600px) { nav { flex-direction: column; gap: 12px; padding: 16px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo"><span class="bite">Bite</span><span class="maps">Maps</span></div>
+  <div class="tabs">
+    <div class="tab active" onclick="show('privacy',this)">Política de privacidad</div>
+    <div class="tab" onclick="show('terms',this)">Términos de uso</div>
+  </div>
+</nav>
+
+<!-- PRIVACIDAD -->
+<div id="p-privacy" class="page active">
+  <div class="container">
+    <h1>Política de Privacidad</h1>
+    <div class="meta">Última actualización: Abril 2026 · Aplicable a: BiteMaps App y Dashboard</div>
+
+    <div class="highlight">
+      <p>📋 Resumen: BiteMaps recopila únicamente los datos necesarios para que la app funcione. No vendemos tus datos a terceros. Nunca.</p>
+    </div>
+
+    <h2>1. Quiénes somos</h2>
+    <p>BiteMaps es una aplicación costarricense de descubrimiento de restaurantes y fidelización de clientes, desarrollada y operada desde Costa Rica. Para consultas sobre privacidad, escribinos a: <a href="mailto:privacidad@bitemaps.cr">privacidad@bitemaps.cr</a></p>
+
+    <h2>2. Qué información recopilamos</h2>
+    <p><strong>Información que vos nos das:</strong></p>
+    <ul>
+      <li>Correo electrónico y contraseña al crear tu cuenta</li>
+      <li>Nombre opcional para personalizar la experiencia</li>
+    </ul>
+    <p><strong>Información generada por tu uso:</strong></p>
+    <ul>
+      <li>Escaneos QR — qué restaurante, cuándo y cuántos puntos ganaste</li>
+      <li>Premios canjeados y historial de puntos</li>
+      <li>Retos completados y posición en el ranking</li>
+      <li>Reseñas que escribas sobre restaurantes</li>
+    </ul>
+    <p><strong>Información técnica automática:</strong></p>
+    <ul>
+      <li>Ubicación aproximada (solo cuando usás el mapa — podés negarla)</li>
+      <li>Tipo de dispositivo y versión del sistema operativo</li>
+      <li>Logs de errores técnicos para mejorar la app</li>
+    </ul>
+
+    <h2>3. Para qué usamos tu información</h2>
+    <ul>
+      <li>Mostrarte restaurantes cercanos en el mapa</li>
+      <li>Acreditar y mostrar tus puntos acumulados</li>
+      <li>Procesar el canje de premios</li>
+      <li>Calcular tu posición en el ranking</li>
+      <li>Enviarte notificaciones sobre puntos, premios y retos (si activaste las notificaciones)</li>
+      <li>Mejorar la app basándonos en patrones de uso anónimos</li>
+    </ul>
+
+    <h2>4. Qué NO hacemos con tus datos</h2>
+    <ul>
+      <li>❌ No vendemos tus datos personales a terceros</li>
+      <li>❌ No compartimos tu información con anunciantes</li>
+      <li>❌ No usamos tus datos para publicidad dirigida fuera de BiteMaps</li>
+      <li>❌ No guardamos contraseñas en texto plano (usamos encriptación)</li>
+    </ul>
+
+    <h2>5. Cómo compartimos tu información</h2>
+    <p>Compartimos información limitada únicamente en estos casos:</p>
+    <ul>
+      <li><strong>Con restaurantes afiliados:</strong> Solo ven estadísticas anónimas (ej: "47 escaneos este mes"). Nunca ven tu nombre ni email.</li>
+      <li><strong>Con Supabase:</strong> Nuestro proveedor de base de datos y autenticación, con servidores en AWS. <a href="https://supabase.com/privacy" target="_blank">Ver política de Supabase</a></li>
+      <li><strong>Por obligación legal:</strong> Si una autoridad competente en Costa Rica lo requiere con orden judicial.</li>
+    </ul>
+
+    <h2>6. Seguridad de tus datos</h2>
+    <p>Tomamos la seguridad muy en serio. Implementamos:</p>
+    <ul>
+      <li>Encriptación de contraseñas con bcrypt</li>
+      <li>Conexiones HTTPS en todas las comunicaciones</li>
+      <li>Row Level Security (RLS) — cada usuario solo accede a sus propios datos</li>
+      <li>Validación server-side de todas las transacciones de puntos</li>
+    </ul>
+
+    <h2>7. Tus derechos</h2>
+    <p>Tenés derecho a:</p>
+    <ul>
+      <li><strong>Acceder</strong> a todos tus datos personales</li>
+      <li><strong>Corregir</strong> datos incorrectos</li>
+      <li><strong>Eliminar</strong> tu cuenta y todos tus datos</li>
+      <li><strong>Exportar</strong> tu historial de puntos y actividad</li>
+    </ul>
+    <p>Para ejercer estos derechos, escribinos a <a href="mailto:privacidad@bitemaps.cr">privacidad@bitemaps.cr</a> y respondemos en máximo 5 días hábiles.</p>
+
+    <h2>8. Menores de edad</h2>
+    <p>BiteMaps no está dirigida a menores de 13 años. Si tenés menos de 13 años, no uses la app. Si sos padre/madre y detectás que tu hijo/a menor de 13 años creó una cuenta, escribinos para eliminarla.</p>
+
+    <h2>9. Retención de datos</h2>
+    <p>Guardamos tus datos mientras tu cuenta esté activa. Al eliminar tu cuenta, borramos todos tus datos personales en un plazo máximo de 30 días, excepto los registros que la ley costarricense nos obligue a conservar.</p>
+
+    <h2>10. Cambios a esta política</h2>
+    <p>Si hacemos cambios significativos, te notificaremos en la app con al menos 14 días de anticipación. La fecha de "Última actualización" al inicio de este documento siempre refleja la versión vigente.</p>
+
+    <h2>11. Contacto</h2>
+    <p>Para cualquier consulta sobre privacidad:<br>
+    📧 <a href="mailto:privacidad@bitemaps.cr">privacidad@bitemaps.cr</a><br>
+    🇨🇷 Costa Rica</p>
+  </div>
+</div>
+
+<!-- TÉRMINOS -->
+<div id="p-terms" class="page">
+  <div class="container">
+    <h1>Términos de Uso</h1>
+    <div class="meta">Última actualización: Abril 2026 · Al usar BiteMaps aceptás estos términos</div>
+
+    <h2>1. Aceptación</h2>
+    <p>Al descargar y usar BiteMaps, aceptás estos Términos de Uso. Si no estás de acuerdo, no uses la app.</p>
+
+    <h2>2. El servicio</h2>
+    <p>BiteMaps es una plataforma que conecta usuarios con restaurantes en Costa Rica mediante un sistema de puntos y recompensas. El servicio incluye la app móvil, el mapa de restaurantes, el sistema de QR y el canje de premios.</p>
+
+    <h2>3. Tu cuenta</h2>
+    <ul>
+      <li>Sos responsable de mantener tu contraseña segura</li>
+      <li>No podés crear más de una cuenta por persona</li>
+      <li>No podés transferir tu cuenta a otra persona</li>
+      <li>Nos reservamos el derecho de suspender cuentas con actividad sospechosa</li>
+    </ul>
+
+    <h2>4. Sistema de puntos</h2>
+    <ul>
+      <li>Los puntos se acreditan al escanear QR válidos de restaurantes afiliados</li>
+      <li>Los puntos no tienen valor monetario y no son canjeables por dinero</li>
+      <li>Los puntos pueden vencer si no hay actividad en 12 meses</li>
+      <li>Nos reservamos el derecho de ajustar el valor de los puntos con 30 días de aviso</li>
+      <li><strong>Fraude:</strong> El uso de métodos automatizados, apps de terceros o cualquier método para acumular puntos de forma no legítima resulta en suspensión inmediata de la cuenta y pérdida de todos los puntos</li>
+    </ul>
+
+    <h2>5. Premios y canjes</h2>
+    <ul>
+      <li>Los premios son ofrecidos por los restaurantes afiliados, no por BiteMaps</li>
+      <li>BiteMaps no garantiza la disponibilidad de premios específicos</li>
+      <li>Los premios canjeados no son reembolsables ni transferibles</li>
+      <li>Para reclamar un premio, mostrá el código en el restaurante dentro de las 48 horas del canje</li>
+    </ul>
+
+    <h2>6. Conducta del usuario</h2>
+    <p>Al usar BiteMaps te comprometés a no:</p>
+    <ul>
+      <li>Publicar reseñas falsas o difamatorias</li>
+      <li>Intentar hackear, hacer ingeniería inversa o comprometer la seguridad de la app</li>
+      <li>Usar la app para actividades ilegales</li>
+      <li>Crear cuentas falsas o usar identidades de terceros</li>
+      <li>Usar bots o scripts para automatizar acciones en la app</li>
+    </ul>
+
+    <h2>7. Contenido del usuario</h2>
+    <p>Al publicar reseñas o comentarios, nos otorgás una licencia no exclusiva para mostrar ese contenido en la app. Sos responsable del contenido que publicás. No publicar contenido ofensivo, discriminatorio o falso.</p>
+
+    <h2>8. Limitación de responsabilidad</h2>
+    <p>BiteMaps actúa como intermediario entre usuarios y restaurantes. No somos responsables de:</p>
+    <ul>
+      <li>La calidad de la comida o servicio de los restaurantes</li>
+      <li>El incumplimiento de premios por parte de restaurantes</li>
+      <li>Pérdida de datos por causas fuera de nuestro control</li>
+    </ul>
+
+    <h2>9. Modificaciones al servicio</h2>
+    <p>Podemos modificar o discontinuar el servicio con 30 días de aviso previo. En caso de cierre definitivo, los puntos acumulados podrán canjearse durante ese período.</p>
+
+    <h2>10. Ley aplicable</h2>
+    <p>Estos términos se rigen por las leyes de la República de Costa Rica. Cualquier disputa se resolverá en los tribunales de Costa Rica.</p>
+
+    <h2>11. Contacto</h2>
+    <p>📧 <a href="mailto:soporte@bitemaps.cr">soporte@bitemaps.cr</a><br>🇨🇷 Costa Rica</p>
+  </div>
+</div>
+
+<script>
+function show(id, el) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('p-' + id).classList.add('active');
+  el.classList.add('active');
+}
+</script>
+</body>
+</html>
